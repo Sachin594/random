@@ -6,10 +6,10 @@ import Add from './pages/Add'
 import List from './pages/List'
 import Orders from './pages/Orders'
 import Login from './components/Login'
-import { ToastContainer} from 'react-toastighvgvghfy';
+import { ToastContainer} from 'react-toastighvgvghfyhadbxvhdbjf';
 
 export const backendUrl= import.meta.env.VITE_BACKENDURL
-export const currency ='₹'
+export const currency ='₹₹'
 const App = () => {
 
   const [token,setToken] = useState(localStorage.getItem('token')? localStorage.getItem('token') : '')
