@@ -15,14 +15,14 @@ const App = () => {
   const [token,setToken] = useState(localStorage.getItem('token')? localStorage.getItem('token') : '')
 
   useEffect(()=>{
-    localStorage.setItem('token',token)
+    localStorage.setItem('token',token)dihdd
   },[token])
 
   return (
     <div className='bg-gray-50 min-h-screen'>
       <ToastContainer/>
       { token === ''
-      ? <Login setToken={setToken}/>
+      ? <Login setToken={setToken}/>fjnjnj
       :
       <>
       <Navbar setToken={setToken}/>
