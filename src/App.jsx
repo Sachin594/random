@@ -6,23 +6,23 @@ import Add from './pages/Add'
 import List from './pages/List'
 import Orders from './pages/Orders'
 import Login from './components/Login'
-import { ToastContainer} from 'react-toastighvgvghfyhadbxvhdbjf';
+import { ToastContainer} from 'react-toast';
 
-export const backendUrl= import.meta.env.VITE_BACKENDURL
-export const currency ='₹₹'
+export const backendUrl= import.meta.env
+export const currency ='₹'
 const App = () => {
 
   const [token,setToken] = useState(localStorage.getItem('token')? localStorage.getItem('token') : '')
 
   useEffect(()=>{
-    localStorage.setItem('token',token)dihdd
+    localStorage.setItem('token',token)
   },[token])
 
   return (
     <div className='bg-gray-50 min-h-screen'>
       <ToastContainer/>
       { token === ''
-      ? <Login setToken={setToken}/>fjnjnj
+      ? <Login setToken={setToken}/>
       :
       <>
       <Navbar setToken={setToken}/>
